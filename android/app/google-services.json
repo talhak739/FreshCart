@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "369900294364",
+    "project_id": "fresh-cart-xxiou33",
+    "storage_bucket": "fresh-cart-xxiou33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369900294364:android:2e24ef9af959b709a42419",
+        "android_client_info": {
+          "package_name": "com.example.mart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGwcsYYe--R3_W8OyNv83U08tQoDDeTqA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
